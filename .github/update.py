@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 import json, subprocess, re, html
 from pathlib import Path
+from math import pi, cos, sin
 
 year = datetime.now(timezone.utc).year
 def api(*args):
@@ -34,25 +35,39 @@ else:
     raise RuntimeError('Search limit reached')
 if len(recent)<min(5,values[0]):
     raise RuntimeError('Missing merged PRs')
-rows = ['### Recently merged','', '| Pull request | Change | Merged |','| :-- | :-- | --: |']
+rows = ['### Recently merged','']
 for url,(date,title) in recent:
     owner,repo,_,num = url.split('/')[-4:]
     safe = html.escape(' '.join(title.split())).replace('|','&#124;')
     safe = re.sub(r'([\x5b\x5d*_~`\\])', lambda m: f'&#{ord(m[0])};', safe)
-    rows.append(f'| [{owner}/{repo}#{num}]({url}) | {safe} | {date[:10]} |')
-alt = ' · '.join(f'{n:,} {label}' for n,label in zip(values,labels))
-svg = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 172" width="960" height="172">
-<rect width="960" height="172" rx="18" fill="#101824"/>
-<g font-family="DejaVu Sans, sans-serif">
-<circle cx="35" cy="31" r="5" fill="#66edc5"/>
-<text x="51" y="36" font-size="13" letter-spacing="3" fill="#91f1d3">PUBLIC ACTIVITY</text>''']
-for i in range(16):
-    svg.append(f'<path d="M570 {i*2-9} Q660 {88-i*4} 760 {11-i*2} T960 {42-i*3}" fill="none" stroke="#54dcbd" opacity=".35"/>')
+    day = datetime.fromisoformat(date.replace('Z','+00:00')).strftime('%b %d')
+    rows.append(f'[`{repo}#{num}`]({url}) &nbsp; {safe} <sub> · {day}</sub><br>')
+alt = 'Akshay Rajhans — Software engineer, New Delhi. ' + ' · '.join(f'{n:,} {label}' for n,label in zip(values,labels))
+svg = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380">
+<defs>
+  <radialGradient id="light" cx="82%" cy="23%" r="59%">
+    <stop stop-color="#252528"/><stop offset="1" stop-color="#09090a"/>
+  </radialGradient>
+  <linearGradient id="silver" x2="0.9" y2="0.4">
+    <stop stop-color="#fafafa"/><stop offset="0.5" stop-color="#69696e"/><stop offset="1" stop-color="#ededee"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="380" rx="22" fill="url(#light)"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fafafa">
+<text x="44" y="66" font-family="monospace" font-size="16" letter-spacing="3" fill="#bebec4">NEW DELHI  /  INDIA</text>
+<text x="40" y="154" font-size="77" letter-spacing="-4">Akshay<tspan font-family="Georgia,serif" font-style="italic" fill="#dadade" letter-spacing="-3"> Rajhans</tspan></text>
+<text x="44" y="207" font-size="25" fill="#c6c6ca">Software engineer · Founder of Resumit AI</text>
+<g transform="translate(770 126) scale(.91) rotate(-26)" stroke="url(#silver)" fill="none" stroke-width="1.1">''']
+# Rotated elliptical sections form a wireframe sculpture.
+for i in range(84):
+    t = 2*pi*i/84
+    svg.append(f'<ellipse rx="60" ry="26" transform="translate({90*cos(t):.2f} {64*sin(t):.2f}) rotate({270*i/84:.2f})"/>')
+svg.append('</g><path d="M42 254H918" stroke="#39393e"/>')
 for i,(n,label) in enumerate(zip(values,labels)):
-    x = 30+235*i
+    x = 150+220*i
     if i:
-        svg.append(f'<path d="M{x-26} 67v77" stroke="#304054"/>')
-    svg.append(f'<text x="{x}" y="111" font-size="52" font-weight="700" fill="#f0f7ff">{n:,}</text><text x="{x}" y="143" font-size="19" fill="#aec5dc">{label}</text>')
+        svg.append(f'<path d="M{x-110} 285v62" stroke="#363639"/>')
+    svg.append(f'<text x="{x}" y="313" font-size="44" text-anchor="middle">{n:,}</text><text x="{x}" y="348" font-size="21" text-anchor="middle" fill="#bdbdc4">{label}</text>')
 Path('activity.svg').write_text(''.join(svg)+'</g></svg>',encoding='utf8')
 path = Path('README.md')
 content = path.read_text(encoding='utf8')
@@ -61,6 +76,6 @@ def update(start,end,body):
     a,rest = content.split('<!-- '+start+' -->')
     _,b = rest.split('<!-- /'+end+' -->')
     content = a+'<!-- '+start+' -->\n'+body+'\n<!-- /'+end+' -->'+b
-update('activity','activity',f'![{alt}](./activity.svg)')
+update('activity','activity',f'<img src="./activity.svg" width="100%" alt="{alt}">')
 update('merged','merged','\n'.join(rows))
 path.write_text(content,encoding='utf8')
