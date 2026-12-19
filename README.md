@@ -7,7 +7,7 @@
 I build search engines, web apps, and developer tools. My favorite bugs are the quiet ones, like the tokenizer that was cutting the ends off documentation passages before they ever reached the search index.
 
 <!-- activity -->
-![35 Merged PRs · 28 Open PRs · 290 Commits · 2026 · 10 Issues · 2026](./activity.svg)
+![35 Merged PRs · 28 Open PRs · 291 Commits · 2026 · 10 Issues · 2026](./activity.svg)
 <!-- /activity -->
 
 ### Selected builds
