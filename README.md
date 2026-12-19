@@ -2,9 +2,9 @@
 
 **Software engineer · Founder of [Resumit AI](https://resumit-ai.xyz)**
 
-[Portfolio](https://akshayrajhans.vercel.app) &nbsp; / &nbsp; [Résumé ↗](https://akshayrajhans.vercel.app/assets/Akshay-Rajhans-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/akshay-rajhans) &nbsp; / &nbsp; [X](https://x.com/akshaytheflash) &nbsp; / &nbsp; [Email](mailto:akshaytheflash@gmail.com)
+[Portfolio](https://akshayrajhans.vercel.app) &nbsp; / &nbsp; [Résumé ↗](https://github.com/akshaytheflash/akshaytheflash/blob/main/Akshay-Rajhans-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/akshay-rajhans) &nbsp; / &nbsp; [X](https://x.com/akshaytheflash) &nbsp; / &nbsp; [Email](mailto:akshaytheflash@gmail.com)
 
-I build search engines, web apps, and developer tools. My favorite bugs are the quiet ones, like the tokenizer that was cutting the ends off documentation passages before they ever reached the search index.
+I’m studying IT at Maharaja Surajmal Institute of Technology in New Delhi. I build search tools, browser-based CAD software, and security utilities. At Resumit AI, I built and deployed a résumé analyzer that gives section-by-section feedback.
 
 <!-- activity -->
 ![35 Merged PRs · 28 Open PRs · 291 Commits · 2026 · 10 Issues · 2026](./activity.svg)
@@ -16,10 +16,10 @@ I build search engines, web apps, and developer tools. My favorite bugs are the 
 Search 36,252 passages from the Python, FastAPI, and PostgreSQL docs. I combined keyword and semantic rankings in one SQL query. On a FastAPI test question, the right passage moved from third to first.
 
 **[Kinetic Forge 3D ↗](https://3drender-nine.vercel.app/)** &nbsp; · &nbsp; `React` `Three.js` `GLSL` &nbsp; · &nbsp; [Source](https://github.com/akshaytheflash/3d-renderer)  
-A browser-based CAD playground with 50 live controls. The WebGL renderer only redraws when the scene changes.
+Design a model, spot overhangs past 45° in a live heatmap, then simulate the print layer by layer. The simulator estimates time, filament use, and cost across five materials and four printer profiles.
 
-**[Resumit AI ↗](https://resumit-ai.xyz)** &nbsp; · &nbsp; `Full stack` `LLMs`  
-I built a résumé analyzer that walks through each section and suggests edits based on applicant tracking criteria. I shipped the whole product solo, from the feedback pipeline to the reverse proxy.
+**[AkRecon ↗](https://github.com/akshaytheflash/akrecon)** &nbsp; · &nbsp; `Go` `HTTP` `TLS`  
+I built a cross-platform CLI for web security testing. It checks TLS settings and HTTP security headers from a single binary with no external dependencies.
 
 ### Engineering notes
 
@@ -39,5 +39,5 @@ At **CSIR – National Physical Laboratory**, I wrote 500+ pytest tests to raise
 
 ---
 
-I also [write about digital forensics](https://cyberheaven.eu/articles/the-forensics-guide-to-windows-prefetch-analyzing-execution-spotting-lolbins/). Always happy to trade music recommendations.
+I won **first place at ClueQuest CTF** at GTBIT Delhi. I also [write about digital forensics](https://cyberheaven.eu/articles/the-forensics-guide-to-windows-prefetch-analyzing-execution-spotting-lolbins/). Always happy to trade music recommendations.
 
