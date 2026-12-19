@@ -1,27 +1,43 @@
-# 💫 About Me:
-🔭 I’m currently working on a target enumeration utility for CTFs<br>👯 I’m looking to collaborate on c++, web development and cybersec projects<br>🌱 I’m currently learning pentesting<br>💬 Ask me about my music taste<br>⚡ Fun fact I am a very positive person
+<h1>Akshay Rajhans</h1>
 
+**Software engineer · Founder of [Resumit AI](https://resumit-ai.xyz)**
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/akshay.dll) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/akshaytheflash) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-rajhans) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akshaytheflash@gmail.com) 
+[Portfolio](https://akshayrajhans.vercel.app) &nbsp; / &nbsp; [Résumé ↗](https://akshayrajhans.vercel.app/assets/Akshay-Rajhans-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/akshay-rajhans) &nbsp; / &nbsp; [X](https://x.com/akshaytheflash) &nbsp; / &nbsp; [Email](mailto:akshaytheflash@gmail.com)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=akshaytheflash&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=akshaytheflash&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=akshaytheflash&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build search engines, web apps, and developer tools. My favorite bugs are the quiet ones, like the tokenizer that was cutting the ends off documentation passages before they ever reached the search index.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=akshaytheflash&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<!-- activity -->
+![35 Merged PRs · 28 Open PRs · 290 Commits · 2026 · 10 Issues · 2026](./activity.svg)
+<!-- /activity -->
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### Selected builds
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=akshaytheflash&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**[DocSearch ↗](https://docsearch-rose.vercel.app)** &nbsp; · &nbsp; `TypeScript` `PostgreSQL` `MiniLM`  
+Search 36,252 passages from the Python, FastAPI, and PostgreSQL docs. I combined keyword and semantic rankings in one SQL query. On a FastAPI test question, the right passage moved from third to first.
+
+**[Kinetic Forge 3D ↗](https://3drender-nine.vercel.app/)** &nbsp; · &nbsp; `React` `Three.js` `GLSL` &nbsp; · &nbsp; [Source](https://github.com/akshaytheflash/3d-renderer)  
+A browser-based CAD playground with 50 live controls. The WebGL renderer only redraws when the scene changes.
+
+**[Resumit AI ↗](https://resumit-ai.xyz)** &nbsp; · &nbsp; `Full stack` `LLMs`  
+I built a résumé analyzer that walks through each section and suggests edits based on applicant tracking criteria. I shipped the whole product solo, from the feedback pipeline to the reverse proxy.
+
+### Engineering notes
+
+At **CSIR – National Physical Laboratory**, I wrote 500+ pytest tests to raise REST API coverage from under 10% to over 85%. Moving synchronous Django code to async roughly tripled throughput with 200+ concurrent users.
+
+<!-- merged -->
+### Recently merged
+
+| Pull request | Change | Merged |
+| :-- | :-- | --: |
+| [ktrubilo9/packetlens#50](https://github.com/ktrubilo9/packetlens/pull/50) | Add --ethernet to show MAC addresses | 2026-12-19 |
+| [ktrubilo9/packetlens#49](https://github.com/ktrubilo9/packetlens/pull/49) | Decode ICMP echo, unreachable and time-exceeded messages | 2026-12-19 |
+| [ujjwalv01/releaseproof#253](https://github.com/ujjwalv01/releaseproof/pull/253) | feat(action): add badge-path input for shields.io badge | 2026-12-19 |
+| [ujjwalv01/releaseproof#254](https://github.com/ujjwalv01/releaseproof/pull/254) | feat(cli): add --format markdown to check command | 2026-12-19 |
+| [metraflaxtech-png/agent-toolbelt#99](https://github.com/metraflaxtech-png/agent-toolbelt/pull/99) | fix(installer): preflight source files before creating the destination | 2026-12-19 |
+<!-- /merged -->
 
 ---
-[![](https://visitcount.itsvg.in/api?id=akshaytheflash&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I also [write about digital forensics](https://cyberheaven.eu/articles/the-forensics-guide-to-windows-prefetch-analyzing-execution-spotting-lolbins/). Always happy to trade music recommendations.
+
