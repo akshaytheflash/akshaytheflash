@@ -2,7 +2,7 @@
 
 **Software engineer · Founder of [Resumit AI](https://resumit-ai.xyz)**
 
-[Portfolio](https://akshayrajhans.vercel.app) &nbsp; / &nbsp; [Résumé ↗](https://github.com/akshaytheflash/akshaytheflash/blob/main/Akshay-Rajhans-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/akshay-rajhans) &nbsp; / &nbsp; [X](https://x.com/akshaytheflash) &nbsp; / &nbsp; [Email](mailto:akshaytheflash@gmail.com)
+[Portfolio](https://akshayrajhans.vercel.app) &nbsp; / &nbsp; [Résumé ↗](https://akshayrajhans.vercel.app/assets/Akshay-Rajhans-Resume.pdf) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/akshay-rajhans) &nbsp; / &nbsp; [X](https://x.com/akshaytheflash) &nbsp; / &nbsp; [Email](mailto:akshaytheflash@gmail.com)
 
 I’m studying IT at Maharaja Surajmal Institute of Technology in New Delhi. I build search tools, browser-based CAD software, and security utilities. At Resumit AI, I built and deployed a résumé analyzer that gives section-by-section feedback.
 
