@@ -12,13 +12,13 @@ query = """
  merged:search(type:ISSUE,query:"is:pr author:akshaytheflash is:public is:merged"){issueCount}
  opened:search(type:ISSUE,query:"is:pr author:akshaytheflash is:public is:open"){issueCount}
  user(login:"akshaytheflash"){contributionsCollection(from:"YEAR-01-01T00:00:00Z"){
- totalCommitContributions totalIssueContributions}}
+ totalCommitContributions}}
 }
 """
 data = api('graphql','-f','query='+query.replace('YEAR',str(year)))['data']
 stats = data['user']['contributionsCollection']
-values = [data['merged']['issueCount'],data['opened']['issueCount'],stats['totalCommitContributions'],stats['totalIssueContributions']]
-labels = ['Merged PRs','Open PRs',f'Commits · {year}',f'Issues · {year}']
+values = [data['merged']['issueCount'],data['opened']['issueCount'],stats['totalCommitContributions']]
+labels = ['Merged PRs','Open PRs',f'Commits · {year}']
 # Updated time bounds merge time, so stop once older pages cannot affect the top five.
 prs = {}
 for page in range(1,11):
@@ -64,9 +64,9 @@ for i in range(84):
     svg.append(f'<ellipse rx="60" ry="26" transform="translate({90*cos(t):.2f} {64*sin(t):.2f}) rotate({270*i/84:.2f})"/>')
 svg.append('</g><path d="M42 254H918" stroke="#39393e"/>')
 for i,(n,label) in enumerate(zip(values,labels)):
-    x = 150+220*i
+    x = 188+292*i
     if i:
-        svg.append(f'<path d="M{x-110} 285v62" stroke="#363639"/>')
+        svg.append(f'<path d="M{x-146} 285v62" stroke="#363639"/>')
     svg.append(f'<text x="{x}" y="313" font-size="44" text-anchor="middle">{n:,}</text><text x="{x}" y="348" font-size="21" text-anchor="middle" fill="#bdbdc4">{label}</text>')
 Path('activity.svg').write_text(''.join(svg)+'</g></svg>',encoding='utf8')
 path = Path('README.md')
