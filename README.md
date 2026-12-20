@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 35 Merged PRs · 36 Open PRs · 296 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 40 Merged PRs · 31 Open PRs · 301 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
-[`packetlens#50`](https://github.com/ktrubilo9/packetlens/pull/50) &nbsp; Add --ethernet to show MAC addresses <sub> · Dec 19</sub><br>
-[`packetlens#49`](https://github.com/ktrubilo9/packetlens/pull/49) &nbsp; Decode ICMP echo, unreachable and time-exceeded messages <sub> · Dec 19</sub><br>
-[`releaseproof#253`](https://github.com/ujjwalv01/releaseproof/pull/253) &nbsp; feat(action): add badge-path input for shields.io badge <sub> · Dec 19</sub><br>
-[`releaseproof#254`](https://github.com/ujjwalv01/releaseproof/pull/254) &nbsp; feat(cli): add --format markdown to check command <sub> · Dec 19</sub><br>
-[`agent-toolbelt#99`](https://github.com/metraflaxtech-png/agent-toolbelt/pull/99) &nbsp; fix(installer): preflight source files before creating the destination <sub> · Dec 19</sub><br>
+[`ode#1096`](https://github.com/OpenDataEnsemble/ode/pull/1096) &nbsp; docs: add a privacy checklist before sharing screenshots or logs <sub> · Dec 19</sub><br>
+[`agent-skills#222`](https://github.com/sno-ai/agent-skills/pull/222) &nbsp; fix(away-brief): refuse a blank --since instead of reading it as midnight (from #216) <sub> · Dec 19</sub><br>
+[`agent-skills#221`](https://github.com/sno-ai/agent-skills/pull/221) &nbsp; fix(catch-report): refuse an empty --since instead of reading it as midnight (from #215) <sub> · Dec 19</sub><br>
+[`ode#1095`](https://github.com/OpenDataEnsemble/ode/pull/1095) &nbsp; docs: correct curl and Python API examples in Community Examples <sub> · Dec 19</sub><br>
+[`dep-why-check#14`](https://github.com/Dewolf1/dep-why-check/pull/14) &nbsp; feat(cli): add --all-paths to show every dependency chain <sub> · Dec 19</sub><br>
 <!-- /merged -->
 
 ---
