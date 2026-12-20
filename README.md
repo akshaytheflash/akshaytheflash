@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 40 Merged PRs · 31 Open PRs · 301 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 45 Merged PRs · 33 Open PRs · 306 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
-[`ode#1096`](https://github.com/OpenDataEnsemble/ode/pull/1096) &nbsp; docs: add a privacy checklist before sharing screenshots or logs <sub> · Dec 19</sub><br>
-[`agent-skills#222`](https://github.com/sno-ai/agent-skills/pull/222) &nbsp; fix(away-brief): refuse a blank --since instead of reading it as midnight (from #216) <sub> · Dec 19</sub><br>
-[`agent-skills#221`](https://github.com/sno-ai/agent-skills/pull/221) &nbsp; fix(catch-report): refuse an empty --since instead of reading it as midnight (from #215) <sub> · Dec 19</sub><br>
-[`ode#1095`](https://github.com/OpenDataEnsemble/ode/pull/1095) &nbsp; docs: correct curl and Python API examples in Community Examples <sub> · Dec 19</sub><br>
-[`dep-why-check#14`](https://github.com/Dewolf1/dep-why-check/pull/14) &nbsp; feat(cli): add --all-paths to show every dependency chain <sub> · Dec 19</sub><br>
+[`dep-why-check#13`](https://github.com/Dewolf1/dep-why-check/pull/13) &nbsp; feat(usage): scan script blocks in .vue and .svelte files <sub> · Dec 20</sub><br>
+[`optimus-ui#2490`](https://github.com/openng-org/optimus-ui/pull/2490) &nbsp; fix(docs): resolve no-unused-vars lint violations <sub> · Dec 20</sub><br>
+[`optimus-ui#2489`](https://github.com/openng-org/optimus-ui/pull/2489) &nbsp; fix: resolve no-case-declarations lint violations <sub> · Dec 20</sub><br>
+[`academic-commercialization-agent#1174`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1174) &nbsp; Match cited papers against the topic aliases in the citation pass <sub> · Dec 20</sub><br>
+[`academic-commercialization-agent#1172`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1172) &nbsp; Leave using and used out of relevance topic keywords <sub> · Dec 20</sub><br>
 <!-- /merged -->
 
 ---
