@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 46 Merged PRs · 49 Open PRs · 309 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 51 Merged PRs · 49 Open PRs · 314 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
-[`rocketmq-rust#15439`](https://github.com/mxsm/rocketmq-rust/pull/15439) &nbsp; &#91;ISSUE #15393&#93;📝Use SyncStateSet::with&#95;values in alter&#95;sync&#95;state&#95;set example <sub> · Dec 21</sub><br>
-[`dep-why-check#13`](https://github.com/Dewolf1/dep-why-check/pull/13) &nbsp; feat(usage): scan script blocks in .vue and .svelte files <sub> · Dec 20</sub><br>
-[`optimus-ui#2490`](https://github.com/openng-org/optimus-ui/pull/2490) &nbsp; fix(docs): resolve no-unused-vars lint violations <sub> · Dec 20</sub><br>
-[`optimus-ui#2489`](https://github.com/openng-org/optimus-ui/pull/2489) &nbsp; fix: resolve no-case-declarations lint violations <sub> · Dec 20</sub><br>
-[`academic-commercialization-agent#1174`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1174) &nbsp; Match cited papers against the topic aliases in the citation pass <sub> · Dec 20</sub><br>
+[`Aletheore#2006`](https://github.com/Aletheore/Aletheore/pull/2006) &nbsp; feat(vulnerabilities): read cabal.project.freeze for Haskell projects <sub> · Dec 21</sub><br>
+[`moode#978`](https://github.com/moode-player/moode/pull/978) &nbsp; Fix the CPU load cap and --clearodc help text in moodeutl <sub> · Dec 21</sub><br>
+[`optimus-ui#2519`](https://github.com/openng-org/optimus-ui/pull/2519) &nbsp; fix(icons): let the icon components use the default OnPush strategy <sub> · Dec 21</sub><br>
+[`Aletheore#2007`](https://github.com/Aletheore/Aletheore/pull/2007) &nbsp; docs(glossary): define code graph terms <sub> · Dec 21</sub><br>
+[`kana-dojo#35999`](https://github.com/lingdojo/kana-dojo/pull/35999) &nbsp; content: add new japanese haiku <sub> · Dec 21</sub><br>
 <!-- /merged -->
 
 ---
