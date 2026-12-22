@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 51 Merged PRs · 49 Open PRs · 314 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 55 Merged PRs · 63 Open PRs · 318 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`Django-CRM#1004`](https://github.com/Django-CRM/Django-CRM/pull/1004) &nbsp; fix(mobile): add tooltips to icon-only buttons on detail screens <sub> · Dec 22</sub><br>
+[`optimus-ui#2494`](https://github.com/openng-org/optimus-ui/pull/2494) &nbsp; fix: remove useless assignments flagged by no-useless-assignment <sub> · Dec 22</sub><br>
+[`academic-commercialization-agent#1187`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1187) &nbsp; Keep a www.fda.gov page when the link check gets HTTP 404 <sub> · Dec 22</sub><br>
+[`academic-commercialization-agent#1188`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1188) &nbsp; Read Hindi and German gated plans in the decision brief <sub> · Dec 22</sub><br>
 [`Aletheore#2006`](https://github.com/Aletheore/Aletheore/pull/2006) &nbsp; feat(vulnerabilities): read cabal.project.freeze for Haskell projects <sub> · Dec 21</sub><br>
-[`moode#978`](https://github.com/moode-player/moode/pull/978) &nbsp; Fix the CPU load cap and --clearodc help text in moodeutl <sub> · Dec 21</sub><br>
-[`optimus-ui#2519`](https://github.com/openng-org/optimus-ui/pull/2519) &nbsp; fix(icons): let the icon components use the default OnPush strategy <sub> · Dec 21</sub><br>
-[`Aletheore#2007`](https://github.com/Aletheore/Aletheore/pull/2007) &nbsp; docs(glossary): define code graph terms <sub> · Dec 21</sub><br>
-[`kana-dojo#35999`](https://github.com/lingdojo/kana-dojo/pull/35999) &nbsp; content: add new japanese haiku <sub> · Dec 21</sub><br>
 <!-- /merged -->
 
 ---
