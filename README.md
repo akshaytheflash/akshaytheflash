@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 63 Merged PRs · 61 Open PRs · 325 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 64 Merged PRs · 60 Open PRs · 326 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`agent-safe-pipeline#614`](https://github.com/decionis/agent-safe-pipeline/pull/614) &nbsp; feat(audit): publish the agent-safe.audit/1 schema and conformance vectors <sub> · Dec 23</sub><br>
 [`agentest#1213`](https://github.com/srpadmanabhuni/agentest/pull/1213) &nbsp; test: cover decision context, trial isolation, consistency and retries <sub> · Dec 23</sub><br>
 [`agentest#1214`](https://github.com/srpadmanabhuni/agentest/pull/1214) &nbsp; test: cover sandbox, alert, approval and export boundaries <sub> · Dec 23</sub><br>
 [`agentest#1215`](https://github.com/srpadmanabhuni/agentest/pull/1215) &nbsp; test: cover rollback, intervention and writes after faulty inputs <sub> · Dec 23</sub><br>
 [`CRM#14071`](https://github.com/ChurchCRM/CRM/pull/14071) &nbsp; perf(telemetry): report church size as buckets on lifecycle events <sub> · Dec 23</sub><br>
-[`CRM#14051`](https://github.com/ChurchCRM/CRM/pull/14051) &nbsp; perf(composer): build an optimized autoloader class map <sub> · Dec 23</sub><br>
 <!-- /merged -->
 
 ---
