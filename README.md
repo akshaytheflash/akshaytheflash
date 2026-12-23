@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 56 Merged PRs · 71 Open PRs · 320 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 63 Merged PRs · 61 Open PRs · 325 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
-[`pytest-testinfra#832`](https://github.com/pytest-dev/pytest-testinfra/pull/832) &nbsp; Skip Paramiko proxy creation for ProxyCommand none <sub> · Dec 22</sub><br>
-[`Django-CRM#1004`](https://github.com/Django-CRM/Django-CRM/pull/1004) &nbsp; fix(mobile): add tooltips to icon-only buttons on detail screens <sub> · Dec 22</sub><br>
-[`optimus-ui#2494`](https://github.com/openng-org/optimus-ui/pull/2494) &nbsp; fix: remove useless assignments flagged by no-useless-assignment <sub> · Dec 22</sub><br>
-[`academic-commercialization-agent#1187`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1187) &nbsp; Keep a www.fda.gov page when the link check gets HTTP 404 <sub> · Dec 22</sub><br>
-[`academic-commercialization-agent#1188`](https://github.com/shuxiachai/academic-commercialization-agent/pull/1188) &nbsp; Read Hindi and German gated plans in the decision brief <sub> · Dec 22</sub><br>
+[`agentest#1213`](https://github.com/srpadmanabhuni/agentest/pull/1213) &nbsp; test: cover decision context, trial isolation, consistency and retries <sub> · Dec 23</sub><br>
+[`agentest#1214`](https://github.com/srpadmanabhuni/agentest/pull/1214) &nbsp; test: cover sandbox, alert, approval and export boundaries <sub> · Dec 23</sub><br>
+[`agentest#1215`](https://github.com/srpadmanabhuni/agentest/pull/1215) &nbsp; test: cover rollback, intervention and writes after faulty inputs <sub> · Dec 23</sub><br>
+[`CRM#14071`](https://github.com/ChurchCRM/CRM/pull/14071) &nbsp; perf(telemetry): report church size as buckets on lifecycle events <sub> · Dec 23</sub><br>
+[`CRM#14051`](https://github.com/ChurchCRM/CRM/pull/14051) &nbsp; perf(composer): build an optimized autoloader class map <sub> · Dec 23</sub><br>
 <!-- /merged -->
 
 ---
