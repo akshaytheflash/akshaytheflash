@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 66 Merged PRs · 57 Open PRs · 327 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 70 Merged PRs · 109 Open PRs · 330 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`v2#4817`](https://github.com/miniflux/v2/pull/4817) &nbsp; fix(api): return empty array for entry tags instead of null <sub> · Dec 24</sub><br>
+[`SoulSync#2997`](https://github.com/Nezreka/SoulSync/pull/2997) &nbsp; fix(stream): stop duplicating Content-Length and Accept-Ranges on full audio responses <sub> · Dec 24</sub><br>
+[`CRM#14053`](https://github.com/ChurchCRM/CRM/pull/14053) &nbsp; perf(skin): cache versioned assets for a year <sub> · Dec 24</sub><br>
+[`croner#556`](https://github.com/Hexagon/croner/pull/556) &nbsp; fix(describe): treat full day-of-month and day-of-week ranges as wildcards <sub> · Dec 24</sub><br>
 [`MyIP#613`](https://github.com/jason5ng32/MyIP/pull/613) &nbsp; Feat(dns-resolver): add DNS.WATCH (DE) <sub> · Dec 24</sub><br>
-[`QuoteTrace#32`](https://github.com/Wareeday/QuoteTrace/pull/32) &nbsp; Document JSONL validation and add CLI status counts <sub> · Dec 23</sub><br>
-[`agent-safe-pipeline#614`](https://github.com/decionis/agent-safe-pipeline/pull/614) &nbsp; feat(audit): publish the agent-safe.audit/1 schema and conformance vectors <sub> · Dec 23</sub><br>
-[`agentest#1213`](https://github.com/srpadmanabhuni/agentest/pull/1213) &nbsp; test: cover decision context, trial isolation, consistency and retries <sub> · Dec 23</sub><br>
-[`agentest#1214`](https://github.com/srpadmanabhuni/agentest/pull/1214) &nbsp; test: cover sandbox, alert, approval and export boundaries <sub> · Dec 23</sub><br>
 <!-- /merged -->
 
 ---
