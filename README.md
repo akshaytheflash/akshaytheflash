@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 71 Merged PRs · 102 Open PRs · 333 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 74 Merged PRs · 107 Open PRs · 335 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`RocketPy#1322`](https://github.com/RocketPy-Team/RocketPy/pull/1322) &nbsp; BUG: raise ValueError when no weather data is in the requested range <sub> · Dec 25</sub><br>
+[`reticle#2762`](https://github.com/reticlehq/reticle/pull/2762) &nbsp; fix(cli): do not count a hidden tab as already at the verify url <sub> · Dec 25</sub><br>
+[`gortex#2950`](https://github.com/zzet/gortex/pull/2950) &nbsp; fix(indexer): re-derive rewritten importers of a deleted file <sub> · Dec 25</sub><br>
 [`antigravity-agent#442`](https://github.com/MonchiLin/antigravity-agent/pull/442) &nbsp; fix(desktop): count the days of past times on the calendar <sub> · Dec 24</sub><br>
 [`v2#4817`](https://github.com/miniflux/v2/pull/4817) &nbsp; fix(api): return empty array for entry tags instead of null <sub> · Dec 24</sub><br>
-[`SoulSync#2997`](https://github.com/Nezreka/SoulSync/pull/2997) &nbsp; fix(stream): stop duplicating Content-Length and Accept-Ranges on full audio responses <sub> · Dec 24</sub><br>
-[`CRM#14053`](https://github.com/ChurchCRM/CRM/pull/14053) &nbsp; perf(skin): cache versioned assets for a year <sub> · Dec 24</sub><br>
-[`croner#556`](https://github.com/Hexagon/croner/pull/556) &nbsp; fix(describe): treat full day-of-month and day-of-week ranges as wildcards <sub> · Dec 24</sub><br>
 <!-- /merged -->
 
 ---
