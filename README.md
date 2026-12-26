@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 74 Merged PRs · 107 Open PRs · 335 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 77 Merged PRs · 103 Open PRs · 338 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`optimus-ui#2493`](https://github.com/openng-org/optimus-ui/pull/2493) &nbsp; fix: resolve ban-ts-comment lint violations <sub> · Dec 25</sub><br>
+[`optimus-ui#2491`](https://github.com/openng-org/optimus-ui/pull/2491) &nbsp; fix: resolve no-useless-escape lint violations <sub> · Dec 25</sub><br>
+[`optimus-ui#2516`](https://github.com/openng-org/optimus-ui/pull/2516) &nbsp; fix: resolve template eqeqeq lint violations <sub> · Dec 25</sub><br>
 [`RocketPy#1322`](https://github.com/RocketPy-Team/RocketPy/pull/1322) &nbsp; BUG: raise ValueError when no weather data is in the requested range <sub> · Dec 25</sub><br>
 [`reticle#2762`](https://github.com/reticlehq/reticle/pull/2762) &nbsp; fix(cli): do not count a hidden tab as already at the verify url <sub> · Dec 25</sub><br>
-[`gortex#2950`](https://github.com/zzet/gortex/pull/2950) &nbsp; fix(indexer): re-derive rewritten importers of a deleted file <sub> · Dec 25</sub><br>
-[`antigravity-agent#442`](https://github.com/MonchiLin/antigravity-agent/pull/442) &nbsp; fix(desktop): count the days of past times on the calendar <sub> · Dec 24</sub><br>
-[`v2#4817`](https://github.com/miniflux/v2/pull/4817) &nbsp; fix(api): return empty array for entry tags instead of null <sub> · Dec 24</sub><br>
 <!-- /merged -->
 
 ---
