@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 77 Merged PRs · 101 Open PRs · 338 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 77 Merged PRs · 99 Open PRs · 338 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
