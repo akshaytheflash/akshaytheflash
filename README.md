@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 81 Merged PRs · 95 Open PRs · 346 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 85 Merged PRs · 90 Open PRs · 350 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`bytes#890`](https://github.com/tokio-rs/bytes/pull/890) &nbsp; Fix reversed PartialOrd&lt;BytesMut&gt; for Vec&lt;u8&gt; and &amp;str <sub> · Dec 28</sub><br>
+[`EvoScientist#1052`](https://github.com/EvoScientist/EvoScientist/pull/1052) &nbsp; fix(channels): send the Signal ack reaction in the background <sub> · Dec 28</sub><br>
+[`EvoScientist#1062`](https://github.com/EvoScientist/EvoScientist/pull/1062) &nbsp; fix(channels): keep code blocks after a stray backtick in replies <sub> · Dec 28</sub><br>
+[`HAsmartirrigation#1100`](https://github.com/altmenorg/HAsmartirrigation/pull/1100) &nbsp; Recover sensor updates when a legacy last entry is a list <sub> · Dec 28</sub><br>
 [`reticle#2763`](https://github.com/reticlehq/reticle/pull/2763) &nbsp; fix(engine): do not prescribe edits on a deployed site <sub> · Dec 27</sub><br>
-[`psalm#18384`](https://github.com/vimeo/psalm/pull/18384) &nbsp; Fix false positive for first-class callables of builtins with several signatures <sub> · Dec 27</sub><br>
-[`optimus-ui#2517`](https://github.com/openng-org/optimus-ui/pull/2517) &nbsp; chore(eslint): allow the style class/interface merge <sub> · Dec 27</sub><br>
-[`fiber#5137`](https://github.com/gofiber/fiber/pull/5137) &nbsp; 🐛 bug: logger: turn colors off for a Config copied from ConfigDefault <sub> · Dec 27</sub><br>
-[`optimus-ui#2493`](https://github.com/openng-org/optimus-ui/pull/2493) &nbsp; fix: resolve ban-ts-comment lint violations <sub> · Dec 25</sub><br>
 <!-- /merged -->
 
 ---
