@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 86 Merged PRs · 89 Open PRs · 351 Commits · 2026">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 87 Merged PRs · 87 Open PRs · 353 Commits · 2026">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`cyberheaven.github.io#14`](https://github.com/Cyberheaven/cyberheaven.github.io/pull/14) &nbsp; Create Article “ai-in-dfir-a-gift-to-the-investigator-and-to-the-attacker” +1 <sub> · Dec 30</sub><br>
 [`node-mysql2#4845`](https://github.com/sidorares/node-mysql2/pull/4845) &nbsp; docs: add Nitro compatibility instructions for Cloudflare Workers <sub> · Dec 30</sub><br>
 [`bytes#890`](https://github.com/tokio-rs/bytes/pull/890) &nbsp; Fix reversed PartialOrd&lt;BytesMut&gt; for Vec&lt;u8&gt; and &amp;str <sub> · Dec 28</sub><br>
 [`EvoScientist#1052`](https://github.com/EvoScientist/EvoScientist/pull/1052) &nbsp; fix(channels): send the Signal ack reaction in the background <sub> · Dec 28</sub><br>
 [`EvoScientist#1062`](https://github.com/EvoScientist/EvoScientist/pull/1062) &nbsp; fix(channels): keep code blocks after a stray backtick in replies <sub> · Dec 28</sub><br>
-[`HAsmartirrigation#1100`](https://github.com/altmenorg/HAsmartirrigation/pull/1100) &nbsp; Recover sensor updates when a legacy last entry is a list <sub> · Dec 28</sub><br>
 <!-- /merged -->
 
 ---
