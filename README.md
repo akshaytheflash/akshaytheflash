@@ -1,5 +1,5 @@
 <!-- activity -->
-<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 92 Merged PRs · 92 Open PRs · 3 Commits · 2027">
+<img src="./activity.svg" width="100%" alt="Akshay Rajhans — Software engineer, New Delhi. 96 Merged PRs · 89 Open PRs · 7 Commits · 2027">
 <!-- /activity -->
 
 <p align="center">
@@ -23,11 +23,11 @@ I built [Resumit AI](https://resumit-ai.xyz) to help people improve their résum
 <!-- merged -->
 ### Recently merged
 
+[`config#283`](https://github.com/gookit/config/pull/283) &nbsp; fix: decode extended durations with a leading plus sign <sub> · Jan 02</sub><br>
+[`rdflib#3920`](https://github.com/RDFLib/rdflib/pull/3920) &nbsp; docs: correct the list of matching terms in rdflib.term <sub> · Jan 02</sub><br>
+[`goutil#532`](https://github.com/gookit/goutil/pull/532) &nbsp; fix(strutil): keep skin tone modifiers with their emoji at text boundaries <sub> · Jan 02</sub><br>
+[`rdflib#3898`](https://github.com/RDFLib/rdflib/pull/3898) &nbsp; fix: preserve empty literals in regex store lookups and removals <sub> · Jan 02</sub><br>
 [`fonttools#4629`](https://github.com/fonttools/fonttools/pull/4629) &nbsp; &#91;pointPen&#93; Pass variable components through ReverseContourPointPen <sub> · Jan 02</sub><br>
-[`filesize.js#504`](https://github.com/avoidwork/filesize.js/pull/504) &nbsp; fix: keep large integer sizes finite when rounding decimal places <sub> · Jan 02</sub><br>
-[`optimus-ui#2506`](https://github.com/openng-org/optimus-ui/pull/2506) &nbsp; fix(colorpicker): account for horizontal page scroll when picking saturation <sub> · Jan 01</sub><br>
-[`psalm#18383`](https://github.com/vimeo/psalm/pull/18383) &nbsp; Know the functions and constants of the files a file reaches whatever the population order <sub> · Jan 01</sub><br>
-[`reticle#2761`](https://github.com/reticlehq/reticle/pull/2761) &nbsp; fix(engine): do not prescribe registerStore on a zero-install lease <sub> · Dec 31</sub><br>
 <!-- /merged -->
 
 ---
